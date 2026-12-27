@@ -1,3 +1,5 @@
+![CmdS — Desktop apps and developer tools](./assets/cmds.png)
+
 ## Selected work
 
 | Project | What it does |
